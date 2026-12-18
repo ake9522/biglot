@@ -1,6 +1,6 @@
 ﻿TableName,URL,Column1,Column2,Column3,Column4
-Date,https://www.settrade.com/th/equities/market-data/biglot,"จำนวน 14 รายการ
-         ข้อมูล ณ วันที่ 15 ธ.ค. 2569",,,
+Date,https://www.settrade.com/th/equities/market-data/biglot,"จำนวน 17 รายการ
+         ข้อมูล ณ วันที่ 17 ธ.ค. 2569",,,
 Big Lot,https://www.settrade.com/th/equities/market-data/biglot,ชื่อย่อหลักทรัพย์  (Click to sort Ascending),ปริมาณ ('000 หุ้น)  (Click to sort Ascending),มูลค่า (ล้านบาท)  (Click to sort Ascending),ราคาเฉลี่ย (บาท)  (Click to sort Ascending)
 Big Lot,https://www.settrade.com/th/equities/market-data/biglot,,,,
 Big Lot,https://www.settrade.com/th/equities/market-data/biglot,,,,
@@ -13,17 +13,20 @@ Big Lot,https://www.settrade.com/th/equities/market-data/biglot,,,,
 Big Lot,https://www.settrade.com/th/equities/market-data/biglot,,,,
 Big Lot,https://www.settrade.com/th/equities/market-data/biglot,,,,
 Big Lot,https://www.settrade.com/th/equities/market-data/biglot,ชื่อย่อหลักทรัพย์  (Click to sort Ascending),ปริมาณ ('000 หุ้น)  (Click to sort Ascending),มูลค่า (ล้านบาท)  (Click to sort Ascending),ราคาเฉลี่ย (บาท)  (Click to sort Ascending)
-Big Lot,https://www.settrade.com/th/equities/market-data/biglot,SCB,166,25.13,151.0
-Big Lot,https://www.settrade.com/th/equities/market-data/biglot,CRC,687,20.93,30.49
-Big Lot,https://www.settrade.com/th/equities/market-data/biglot,SP500US80,5500,15.43,2.81
-Big Lot,https://www.settrade.com/th/equities/market-data/biglot,MINT,355,8.31,23.4
-Big Lot,https://www.settrade.com/th/equities/market-data/biglot,NVDA80,301,6.36,21.11
-Big Lot,https://www.settrade.com/th/equities/market-data/biglot,WHA,1234,5.46,4.42
-Big Lot,https://www.settrade.com/th/equities/market-data/biglot,TRUE,300,4.03,13.42
-Big Lot,https://www.settrade.com/th/equities/market-data/biglot,DELTA,20,3.38,169.0
-Big Lot,https://www.settrade.com/th/equities/market-data/biglot,SCC,14,3.29,235.0
-Big Lot,https://www.settrade.com/th/equities/market-data/biglot,HANA13P2703A,2500,2.23,0.89
-Big Lot,https://www.settrade.com/th/equities/market-data/biglot,KCE13C2705A,4000,1.76,0.44
-Big Lot,https://www.settrade.com/th/equities/market-data/biglot,KKP13C2705A,2750,0.96,0.35
-Big Lot,https://www.settrade.com/th/equities/market-data/biglot,ITEL-W6,1600,0.9,0.56
-Big Lot,https://www.settrade.com/th/equities/market-data/biglot,KBANK13C2704A,4000,0.8,0.2
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,TTB,81989,206.61,2.52
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,NVDA80,2517,55.45,22.03
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,TRV,23000,33.12,1.44
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,QQQM19,1700,31.0,18.24
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,CPALL,512,25.97,50.75
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,BSET100,2318,25.18,10.86
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,BDMS,774,15.9,20.55
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,BH,84,15.61,186.5
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,TRUE,1050,13.51,12.88
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,SP500US80,3400,9.55,2.81
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,GULF,101,5.9,58.5
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,SPC,100,5.6,56.0
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,JMT,500,4.58,9.16
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,BA,187,3.55,19.0
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,ADVANC,10,3.24,331.0
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,COM7,103,3.14,30.5
+Big Lot,https://www.settrade.com/th/equities/market-data/biglot,BONDUS01,300,3.01,10.04
